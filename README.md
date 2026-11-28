@@ -1,6 +1,4 @@
 # F4-24Cell-Periodic-Element-Model
-Geometric derivation of atomic periodicity, closed electron shells, and chemical reactivity via D4 triality, 8-cell/16-cell synthesis into the F4 24-cell (Hurwitz units), and orthogonal projection (P1 + P2 = 1, P1P2 = 0) under discrete cyclic frame rate Cn. Bridges particle triality and K=0 water/A4 prebiotic architectures.
-# F4-24Cell-Periodic-Element-Model
 
 **Geometric Derivation of Atomic Periodicity, Closed Shells ($P_1$), and Chemical Reactivity ($P_2$) via $D_4$ Triality and 4D Regular Polytopes**
 
