@@ -36,7 +36,7 @@ Synthesizing two spinor-derived 16-cells yields the **8-cell (tesseract, 16 vert
 
 ---
 
-## Series Context (MU-300 / Jayhawk)
+## Series Context (MU-300)
 
 - **Upstream:** [`D4-Triality-3Cycle-Particle-Model`](https://github.com/MU-300/D4-Triality-3Cycle-Particle-Model) — Triality generations at the particle level
 - **Current:** `F4-24Cell-Periodic-Element-Model` — 4D polytope crystallization of atomic shells and chemical valence
